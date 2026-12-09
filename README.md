@@ -1,18 +1,11 @@
-# Project 5: Order Fulfillment Analysis (Joins + KPIs)
 
-**Level:** Beginner  
-**Primary Tool:** Power BI  
-**Time:** 60-90 minutes
-
----
-
-## 🎯 Business Goal
+## Business Goal
 
 Analyze order fulfillment performance by joining orders with order details to calculate KPIs like fulfillment rate, average delivery time, and revenue per order.
 
 ---
 
-## 📁 Datasets
+## Datasets
 
 | File | Rows | Description |
 |------|------|-------------|
@@ -45,7 +38,7 @@ Analyze order fulfillment performance by joining orders with order details to ca
 
 ---
 
-## ✅ Skills Practiced
+## Skills Practiced
 
 - Table relationships (1:many)
 - SQL JOINs
@@ -53,18 +46,3 @@ Analyze order fulfillment performance by joining orders with order details to ca
 - Calculated columns
 - DAX measures with RELATED
 
----
-
-## 📂 Files
-
-| File | Description |
-|------|-------------|
-| `orders.csv` | Order headers |
-| `order_details.csv` | Order line items |
-| `solution.sql` | SQL queries |
-| `dashboard.pbit` | Power BI template |
-| `analysis.ipynb` | Python notebook |
-
----
-
-*📘 Full tutorial in the book: Chapter 5*
